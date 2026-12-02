@@ -24,6 +24,13 @@
     .pdf-link{color:#244777;border-color:#dfe6f0}.pdf-link:hover{background:#f0f5fc;border-color:#b7c8e3}.map-wrap{background:#e9eef6}.status-toast{background:#10234a}.map-banner,.legend-panel{border-color:#dbe3ef}.legend-heading strong{color:#173361}.popup-table td:first-child{color:#61728e}
     .popup-attributes{min-width:180px}.popup-attribute{display:flex;justify-content:space-between;gap:16px;padding:5px 0;border-top:1px solid #e8edf5;font-size:11px}.popup-attribute span{color:#61728e}.popup-attribute b{max-width:180px;text-align:right;font-weight:650;overflow-wrap:anywhere;color:#1d3153}
     @media(max-width:600px){.brand{font-size:14px}}
+    .partner-logos{display:flex;align-items:center;gap:9px;flex:none;margin-left:auto}
+    .partner-logo{display:block;max-width:150px;max-height:42px;width:auto;height:auto;object-fit:contain;padding:4px 7px;border-radius:5px;background:#fff}
+    .partner-logo--unep{width:78px;height:44px}
+    .partner-logo--cnrs{width:65px;height:44px}
+    .partner-logo--gwp{width:184px;height:44px}
+    @media(max-width:900px){.topbar{gap:12px;padding:0 16px}.brand{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.partner-logos{gap:6px}.partner-logo{padding:3px 5px}.partner-logo--unep{width:65px;height:38px}.partner-logo--cnrs{width:54px;height:38px}.partner-logo--gwp{width:158px;height:38px}}
+    @media(max-width:600px){.app{grid-template-rows:94px 1fr}.topbar{display:flex;flex-wrap:wrap;align-content:center;gap:6px 9px;padding:7px 12px}.brand-mark{width:32px;height:32px;border-radius:9px;flex:none}.brand{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:14px}.brand small{display:none}.partner-logos{width:100%;justify-content:center;gap:8px;margin:0}.partner-logo--unep{width:55px;height:30px}.partner-logo--cnrs{width:46px;height:30px}.partner-logo--gwp{width:138px;height:30px}.top-spacer{display:none}}
   </style>
 </head>
 <body>
@@ -32,6 +39,11 @@
       <div class="brand-mark" aria-hidden="true">⌖</div>
       <div class="brand">WEFE Nexus Basin Visualizer &amp; Decision Support Tool<small>CNRS-L · Basin data explorer</small></div>
       <div class="top-spacer"></div>
+      <div class="partner-logos" role="group" aria-label="Project partners">
+        <img src="assets/partners/cnrs-lebanon.png" alt="National Center for Remote Sensing (SANA RS)" class="partner-logo partner-logo--cnrs">
+        <img src="assets/partners/unep-dhi-cowae.svg" alt="UNEP-DHI Centre for Water and Environment" class="partner-logo partner-logo--unep">
+        <img src="assets/partners/gwp-mediterranean.png" alt="Global Water Partnership Mediterranean" class="partner-logo partner-logo--gwp">
+      </div>
       <div class="top-pill"><span class="dot"></span><span id="topStatus">Loading basin data</span></div>
     </header>
     <main class="layout">
