@@ -28,9 +28,10 @@
     .partner-logo{display:block;max-width:150px;max-height:42px;width:auto;height:auto;object-fit:contain;padding:4px 7px;border-radius:5px;background:#fff}
     .partner-logo--unep{width:78px;height:44px}
     .partner-logo--cnrs{width:65px;height:44px}
+    .partner-logo--cnrs-national{width:116px;height:44px}
     .partner-logo--gwp{width:184px;height:44px}
-    @media(max-width:900px){.topbar{gap:12px;padding:0 16px}.brand{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.partner-logos{gap:6px}.partner-logo{padding:3px 5px}.partner-logo--unep{width:65px;height:38px}.partner-logo--cnrs{width:54px;height:38px}.partner-logo--gwp{width:158px;height:38px}}
-    @media(max-width:600px){.app{grid-template-rows:94px 1fr}.topbar{display:flex;flex-wrap:wrap;align-content:center;gap:6px 9px;padding:7px 12px}.brand-mark{width:32px;height:32px;border-radius:9px;flex:none}.brand{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:14px}.brand small{display:none}.partner-logos{width:100%;justify-content:center;gap:8px;margin:0}.partner-logo--unep{width:55px;height:30px}.partner-logo--cnrs{width:46px;height:30px}.partner-logo--gwp{width:138px;height:30px}.top-spacer{display:none}}
+    @media(max-width:900px){.topbar{gap:12px;padding:0 16px}.brand{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.partner-logos{gap:6px}.partner-logo{padding:3px 5px}.partner-logo--unep{width:65px;height:38px}.partner-logo--cnrs{width:54px;height:38px}.partner-logo--cnrs-national{width:100px;height:38px}.partner-logo--gwp{width:158px;height:38px}}
+    @media(max-width:600px){.app{grid-template-rows:94px 1fr}.topbar{display:flex;flex-wrap:wrap;align-content:center;gap:6px 9px;padding:7px 12px}.brand-mark{width:32px;height:32px;border-radius:9px;flex:none}.brand{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:14px}.brand small{display:none}.partner-logos{width:100%;justify-content:center;gap:6px;margin:0}.partner-logo--unep{width:48px;height:30px}.partner-logo--cnrs{width:44px;height:30px}.partner-logo--cnrs-national{width:68px;height:30px}.partner-logo--gwp{width:112px;height:30px}.top-spacer{display:none}}
     /* Clearer type hierarchy for the basin controls and map labels */
     .eyebrow{font-size:11px;font-weight:800}
     .section-title{font-size:24px;font-weight:700}
@@ -69,11 +70,12 @@
   <div class="app">
     <header class="topbar">
       <div class="brand-mark" aria-hidden="true">⌖</div>
-      <div class="brand">WEFE Nexus Basin Visualizer &amp; Decision Support Tool<small>CNRS-L · Basin data explorer</small></div>
+      <div class="brand">WEFE Nexus Basin Visualizer &amp; Decision Support Tool<small>National Center for Remote Sensing · Basin data explorer</small></div>
       <div class="top-spacer"></div>
       <div class="partner-logos" role="group" aria-label="Project partners">
         <img src="assets/partners/cnrs-lebanon.png" alt="National Center for Remote Sensing (SANA RS)" class="partner-logo partner-logo--cnrs">
         <img src="assets/partners/unep-dhi-cowae.svg" alt="UNEP-DHI Centre for Water and Environment" class="partner-logo partner-logo--unep">
+        <img src="assets/partners/cnrs-international.png" alt="National Council for Scientific Research" class="partner-logo partner-logo--cnrs-national">
         <img src="assets/partners/gwp-mediterranean.png" alt="Global Water Partnership Mediterranean" class="partner-logo partner-logo--gwp">
       </div>
       <div class="top-pill"><span class="dot"></span><span id="topStatus">Loading basin data</span></div>
