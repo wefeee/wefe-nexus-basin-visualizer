@@ -157,7 +157,29 @@
               "name": "Land_Capability",
               "file": "Land_Capability.zip",
               "url": "data/Abou_Ali/Land_Capability/Land_Capability.zip",
-              "displayUrl": "data/display/Abou_Ali/Land_Capability/Land_Capability.topojson.gz"
+              "displayUrl": "data/display/Abou_Ali/Land_Capability/Land_Capability.topojson.gz",
+              "tileUrl": "data/tiles/Abou_Ali/Land_Capability/Land_Capability/{z}/{x}/{y}.pbf",
+              "tileLayer": "features",
+              "tileInfo": {
+                "bounds": [
+                  35.80555736469221,
+                  34.204755859212206,
+                  36.14928218057132,
+                  34.46031709427427
+                ],
+                "geometry": "MultiPolygon",
+                "field": "Ranges",
+                "values": [
+                  "High",
+                  "Low",
+                  "Moderate",
+                  "Very High",
+                  "Very Low"
+                ],
+                "featureCount": 406,
+                "minZoom": 4,
+                "maxZoom": 11
+              }
             }
           ]
         },
@@ -184,7 +206,29 @@
               "name": "Irrigated_Crops_Land_Suitability",
               "file": "Irrigated_Crops_Land_Suitability.zip",
               "url": "data/Abou_Ali/Land_Suitability/Irrigated_Crops_Land_Suitability.zip",
-              "displayUrl": "data/display/Abou_Ali/Land_Suitability/Irrigated_Crops_Land_Suitability.topojson.gz"
+              "displayUrl": "data/display/Abou_Ali/Land_Suitability/Irrigated_Crops_Land_Suitability.topojson.gz",
+              "tileUrl": "data/tiles/Abou_Ali/Land_Suitability/Irrigated_Crops_Land_Suitability/{z}/{x}/{y}.pbf",
+              "tileLayer": "features",
+              "tileInfo": {
+                "bounds": [
+                  35.80555736469221,
+                  34.20475585922981,
+                  36.149282180571326,
+                  34.46031709427427
+                ],
+                "geometry": "MultiPolygon",
+                "field": "Ranges",
+                "values": [
+                  "High",
+                  "Low",
+                  "Moderate",
+                  "Very High",
+                  "Very Low"
+                ],
+                "featureCount": 92,
+                "minZoom": 4,
+                "maxZoom": 11
+              }
             },
             {
               "basin": "Abou_Ali",
@@ -192,7 +236,29 @@
               "name": "Irrigated_Trees_Land_Suitability",
               "file": "Irrigated_Trees_Land_Suitability.zip",
               "url": "data/Abou_Ali/Land_Suitability/Irrigated_Trees_Land_Suitability.zip",
-              "displayUrl": "data/display/Abou_Ali/Land_Suitability/Irrigated_Trees_Land_Suitability.topojson.gz"
+              "displayUrl": "data/display/Abou_Ali/Land_Suitability/Irrigated_Trees_Land_Suitability.topojson.gz",
+              "tileUrl": "data/tiles/Abou_Ali/Land_Suitability/Irrigated_Trees_Land_Suitability/{z}/{x}/{y}.pbf",
+              "tileLayer": "features",
+              "tileInfo": {
+                "bounds": [
+                  35.80555736469221,
+                  34.20475585922981,
+                  36.149282180571326,
+                  34.46031709427427
+                ],
+                "geometry": "MultiPolygon",
+                "field": "Ranges",
+                "values": [
+                  "High",
+                  "Low",
+                  "Moderate",
+                  "Very High",
+                  "Very Low"
+                ],
+                "featureCount": 106,
+                "minZoom": 4,
+                "maxZoom": 11
+              }
             },
             {
               "basin": "Abou_Ali",
@@ -200,7 +266,29 @@
               "name": "Rainfed_Annual_Crops",
               "file": "Rainfed_Annual_Crops.zip",
               "url": "data/Abou_Ali/Land_Suitability/Rainfed_Annual_Crops.zip",
-              "displayUrl": "data/display/Abou_Ali/Land_Suitability/Rainfed_Annual_Crops.topojson.gz"
+              "displayUrl": "data/display/Abou_Ali/Land_Suitability/Rainfed_Annual_Crops.topojson.gz",
+              "tileUrl": "data/tiles/Abou_Ali/Land_Suitability/Rainfed_Annual_Crops/{z}/{x}/{y}.pbf",
+              "tileLayer": "features",
+              "tileInfo": {
+                "bounds": [
+                  35.80472649479949,
+                  34.204755859212206,
+                  36.149282180571326,
+                  34.4603170942743
+                ],
+                "geometry": "MultiPolygon",
+                "field": "Ranges",
+                "values": [
+                  "High",
+                  "Low",
+                  "Moderate",
+                  "Very High",
+                  "Very Low"
+                ],
+                "featureCount": 552,
+                "minZoom": 4,
+                "maxZoom": 11
+              }
             },
             {
               "basin": "Abou_Ali",
@@ -208,7 +296,29 @@
               "name": "Rainfed_Perennial_Trees_Land_Suitability",
               "file": "Rainfed_Perennial_Trees_Land_Suitability.zip",
               "url": "data/Abou_Ali/Land_Suitability/Rainfed_Perennial_Trees_Land_Suitability.zip",
-              "displayUrl": "data/display/Abou_Ali/Land_Suitability/Rainfed_Perennial_Trees_Land_Suitability.topojson.gz"
+              "displayUrl": "data/display/Abou_Ali/Land_Suitability/Rainfed_Perennial_Trees_Land_Suitability.topojson.gz",
+              "tileUrl": "data/tiles/Abou_Ali/Land_Suitability/Rainfed_Perennial_Trees_Land_Suitability/{z}/{x}/{y}.pbf",
+              "tileLayer": "features",
+              "tileInfo": {
+                "bounds": [
+                  35.80555736469221,
+                  34.2047558592298,
+                  36.14928218057132,
+                  34.46031709427428
+                ],
+                "geometry": "MultiPolygon",
+                "field": "Ranges",
+                "values": [
+                  "High",
+                  "Low",
+                  "Moderate",
+                  "Very Low",
+                  "Very_High"
+                ],
+                "featureCount": 416,
+                "minZoom": 4,
+                "maxZoom": 11
+              }
             }
           ]
         },
@@ -770,7 +880,32 @@
               "name": "LUC_2023",
               "file": "LUC_2023.zip",
               "url": "data/Damour/Land_Cover_Land_Use/LUC_2023.zip",
-              "displayUrl": "data/display/Damour/Land_Cover_Land_Use/LUC_2023.topojson.gz"
+              "displayUrl": "data/display/Damour/Land_Cover_Land_Use/LUC_2023.topojson.gz",
+              "tileUrl": "data/tiles/Damour/Land_Cover_Land_Use/LUC_2023/{z}/{x}/{y}.pbf",
+              "tileLayer": "features",
+              "tileInfo": {
+                "bounds": [
+                  35.38675610178981,
+                  33.5912208181622,
+                  35.774801379494455,
+                  33.83443748432179
+                ],
+                "geometry": "Polygon",
+                "field": "L1_descr",
+                "values": [
+                  "Agricultural Areas",
+                  "Artificial Areas",
+                  "Grass Land",
+                  "River",
+                  "Road Network",
+                  "Unproductive Areas",
+                  "Water Bodies",
+                  "Wooded Lands"
+                ],
+                "featureCount": 4092,
+                "minZoom": 4,
+                "maxZoom": 11
+              }
             }
           ]
         },
@@ -784,7 +919,29 @@
               "name": "Irrigated_Crops_Land_Suitability",
               "file": "Irrigated_Crops_Land_Suitability.zip",
               "url": "data/Damour/Land_Suitability/Irrigated_Crops_Land_Suitability.zip",
-              "displayUrl": "data/display/Damour/Land_Suitability/Irrigated_Crops_Land_Suitability.topojson.gz"
+              "displayUrl": "data/display/Damour/Land_Suitability/Irrigated_Crops_Land_Suitability.topojson.gz",
+              "tileUrl": "data/tiles/Damour/Land_Suitability/Irrigated_Crops_Land_Suitability/{z}/{x}/{y}.pbf",
+              "tileLayer": "features",
+              "tileInfo": {
+                "bounds": [
+                  35.38685197078497,
+                  33.591220818162206,
+                  35.77480137949446,
+                  33.83431826374112
+                ],
+                "geometry": "MultiPolygon",
+                "field": "Ranges",
+                "values": [
+                  "High",
+                  "Low",
+                  "Moderate",
+                  "Very High",
+                  "Very Low"
+                ],
+                "featureCount": 105,
+                "minZoom": 4,
+                "maxZoom": 11
+              }
             },
             {
               "basin": "Damour",
@@ -792,7 +949,29 @@
               "name": "Irrigated_Trees_Land_Suitability",
               "file": "Irrigated_Trees_Land_Suitability.zip",
               "url": "data/Damour/Land_Suitability/Irrigated_Trees_Land_Suitability.zip",
-              "displayUrl": "data/display/Damour/Land_Suitability/Irrigated_Trees_Land_Suitability.topojson.gz"
+              "displayUrl": "data/display/Damour/Land_Suitability/Irrigated_Trees_Land_Suitability.topojson.gz",
+              "tileUrl": "data/tiles/Damour/Land_Suitability/Irrigated_Trees_Land_Suitability/{z}/{x}/{y}.pbf",
+              "tileLayer": "features",
+              "tileInfo": {
+                "bounds": [
+                  35.38685197078497,
+                  33.591220818162206,
+                  35.77480137949446,
+                  33.83431826374112
+                ],
+                "geometry": "MultiPolygon",
+                "field": "Ranges",
+                "values": [
+                  "High",
+                  "Low",
+                  "Moderate",
+                  "Very High",
+                  "Very Low"
+                ],
+                "featureCount": 81,
+                "minZoom": 4,
+                "maxZoom": 11
+              }
             },
             {
               "basin": "Damour",
@@ -800,7 +979,29 @@
               "name": "Land_Capability",
               "file": "Land_Capability.zip",
               "url": "data/Damour/Land_Suitability/Land_Capability.zip",
-              "displayUrl": "data/display/Damour/Land_Suitability/Land_Capability.topojson.gz"
+              "displayUrl": "data/display/Damour/Land_Suitability/Land_Capability.topojson.gz",
+              "tileUrl": "data/tiles/Damour/Land_Suitability/Land_Capability/{z}/{x}/{y}.pbf",
+              "tileLayer": "features",
+              "tileInfo": {
+                "bounds": [
+                  35.38685197078496,
+                  33.5912208181622,
+                  35.77480137949446,
+                  33.834318263741096
+                ],
+                "geometry": "MultiPolygon",
+                "field": "Ranges",
+                "values": [
+                  "High",
+                  "Low",
+                  "Moderate",
+                  "Very High",
+                  "Very Low"
+                ],
+                "featureCount": 294,
+                "minZoom": 4,
+                "maxZoom": 11
+              }
             },
             {
               "basin": "Damour",
@@ -808,7 +1009,29 @@
               "name": "Rainfed_Annual_Crops",
               "file": "Rainfed_Annual_Crops.zip",
               "url": "data/Damour/Land_Suitability/Rainfed_Annual_Crops.zip",
-              "displayUrl": "data/display/Damour/Land_Suitability/Rainfed_Annual_Crops.topojson.gz"
+              "displayUrl": "data/display/Damour/Land_Suitability/Rainfed_Annual_Crops.topojson.gz",
+              "tileUrl": "data/tiles/Damour/Land_Suitability/Rainfed_Annual_Crops/{z}/{x}/{y}.pbf",
+              "tileLayer": "features",
+              "tileInfo": {
+                "bounds": [
+                  35.38679414379142,
+                  33.59121768649205,
+                  35.77480137949446,
+                  33.834437484321825
+                ],
+                "geometry": "MultiPolygon",
+                "field": "Ranges",
+                "values": [
+                  "High",
+                  "Low",
+                  "Moderate",
+                  "Very High",
+                  "Very Low"
+                ],
+                "featureCount": 524,
+                "minZoom": 4,
+                "maxZoom": 11
+              }
             },
             {
               "basin": "Damour",
@@ -816,7 +1039,29 @@
               "name": "Rainfed_Perennial_Trees_Land_Suitability",
               "file": "Rainfed_Perennial_Trees_Land_Suitability.zip",
               "url": "data/Damour/Land_Suitability/Rainfed_Perennial_Trees_Land_Suitability.zip",
-              "displayUrl": "data/display/Damour/Land_Suitability/Rainfed_Perennial_Trees_Land_Suitability.topojson.gz"
+              "displayUrl": "data/display/Damour/Land_Suitability/Rainfed_Perennial_Trees_Land_Suitability.topojson.gz",
+              "tileUrl": "data/tiles/Damour/Land_Suitability/Rainfed_Perennial_Trees_Land_Suitability/{z}/{x}/{y}.pbf",
+              "tileLayer": "features",
+              "tileInfo": {
+                "bounds": [
+                  35.38685197078496,
+                  33.5912208181622,
+                  35.77480137949446,
+                  33.83431826374111
+                ],
+                "geometry": "MultiPolygon",
+                "field": "Ranges",
+                "values": [
+                  "High",
+                  "Low",
+                  "Moderate",
+                  "Very High",
+                  "Very Low"
+                ],
+                "featureCount": 456,
+                "minZoom": 4,
+                "maxZoom": 11
+              }
             }
           ]
         },
@@ -1089,7 +1334,29 @@
               "name": "Land_Capability",
               "file": "Land_Capability.zip",
               "url": "data/Ibrahim/Land_Capability/Land_Capability.zip",
-              "displayUrl": "data/display/Ibrahim/Land_Capability/Land_Capability.topojson.gz"
+              "displayUrl": "data/display/Ibrahim/Land_Capability/Land_Capability.topojson.gz",
+              "tileUrl": "data/tiles/Ibrahim/Land_Capability/Land_Capability/{z}/{x}/{y}.pbf",
+              "tileLayer": "features",
+              "tileInfo": {
+                "bounds": [
+                  35.642017632376906,
+                  34.012216355060524,
+                  36.04581872392201,
+                  34.21216167809218
+                ],
+                "geometry": "MultiPolygon",
+                "field": "Ranges",
+                "values": [
+                  "High",
+                  "Low",
+                  "Moderate",
+                  "Very High",
+                  "Very Low"
+                ],
+                "featureCount": 279,
+                "minZoom": 4,
+                "maxZoom": 11
+              }
             }
           ]
         },
@@ -1116,7 +1383,29 @@
               "name": "Irrigated_Crops_Land_Suitability",
               "file": "Irrigated_Crops_Land_Suitability.zip",
               "url": "data/Ibrahim/Land_Suitability/Irrigated_Crops_Land_Suitability.zip",
-              "displayUrl": "data/display/Ibrahim/Land_Suitability/Irrigated_Crops_Land_Suitability.topojson.gz"
+              "displayUrl": "data/display/Ibrahim/Land_Suitability/Irrigated_Crops_Land_Suitability.topojson.gz",
+              "tileUrl": "data/tiles/Ibrahim/Land_Suitability/Irrigated_Crops_Land_Suitability/{z}/{x}/{y}.pbf",
+              "tileLayer": "features",
+              "tileInfo": {
+                "bounds": [
+                  35.6420176323769,
+                  34.012216355060524,
+                  36.04581872391864,
+                  34.21216167802173
+                ],
+                "geometry": "MultiPolygon",
+                "field": "Ranges",
+                "values": [
+                  "High",
+                  "Low",
+                  "Moderate",
+                  "Very High",
+                  "Very Low"
+                ],
+                "featureCount": 90,
+                "minZoom": 4,
+                "maxZoom": 11
+              }
             },
             {
               "basin": "Ibrahim",
@@ -1124,7 +1413,29 @@
               "name": "Irrigated_Trees_Land_Suitability",
               "file": "Irrigated_Trees_Land_Suitability.zip",
               "url": "data/Ibrahim/Land_Suitability/Irrigated_Trees_Land_Suitability.zip",
-              "displayUrl": "data/display/Ibrahim/Land_Suitability/Irrigated_Trees_Land_Suitability.topojson.gz"
+              "displayUrl": "data/display/Ibrahim/Land_Suitability/Irrigated_Trees_Land_Suitability.topojson.gz",
+              "tileUrl": "data/tiles/Ibrahim/Land_Suitability/Irrigated_Trees_Land_Suitability/{z}/{x}/{y}.pbf",
+              "tileLayer": "features",
+              "tileInfo": {
+                "bounds": [
+                  35.6420176323769,
+                  34.012216355060524,
+                  36.04581872391864,
+                  34.21216167802173
+                ],
+                "geometry": "MultiPolygon",
+                "field": "Ranges",
+                "values": [
+                  "High",
+                  "Low",
+                  "Moderate",
+                  "Very High",
+                  "Very Low"
+                ],
+                "featureCount": 90,
+                "minZoom": 4,
+                "maxZoom": 11
+              }
             },
             {
               "basin": "Ibrahim",
@@ -1132,7 +1443,29 @@
               "name": "Rainfed_Annual_Crops",
               "file": "Rainfed_Annual_Crops.zip",
               "url": "data/Ibrahim/Land_Suitability/Rainfed_Annual_Crops.zip",
-              "displayUrl": "data/display/Ibrahim/Land_Suitability/Rainfed_Annual_Crops.topojson.gz"
+              "displayUrl": "data/display/Ibrahim/Land_Suitability/Rainfed_Annual_Crops.topojson.gz",
+              "tileUrl": "data/tiles/Ibrahim/Land_Suitability/Rainfed_Annual_Crops/{z}/{x}/{y}.pbf",
+              "tileLayer": "features",
+              "tileInfo": {
+                "bounds": [
+                  35.642017632376906,
+                  34.012216355060524,
+                  36.04581872392201,
+                  34.21216167809218
+                ],
+                "geometry": "MultiPolygon",
+                "field": "Ranges",
+                "values": [
+                  "High",
+                  "Low",
+                  "Moderate",
+                  "Very High",
+                  "Very Low"
+                ],
+                "featureCount": 308,
+                "minZoom": 4,
+                "maxZoom": 11
+              }
             },
             {
               "basin": "Ibrahim",
@@ -1140,7 +1473,28 @@
               "name": "Rainfed_Perennial_Trees_Land_Suitability",
               "file": "Rainfed_Perennial_Trees_Land_Suitability.zip",
               "url": "data/Ibrahim/Land_Suitability/Rainfed_Perennial_Trees_Land_Suitability.zip",
-              "displayUrl": "data/display/Ibrahim/Land_Suitability/Rainfed_Perennial_Trees_Land_Suitability.topojson.gz"
+              "displayUrl": "data/display/Ibrahim/Land_Suitability/Rainfed_Perennial_Trees_Land_Suitability.topojson.gz",
+              "tileUrl": "data/tiles/Ibrahim/Land_Suitability/Rainfed_Perennial_Trees_Land_Suitability/{z}/{x}/{y}.pbf",
+              "tileLayer": "features",
+              "tileInfo": {
+                "bounds": [
+                  35.6420176323769,
+                  34.01221635506051,
+                  36.04581872391864,
+                  34.21216167802174
+                ],
+                "geometry": "MultiPolygon",
+                "field": "Ranges",
+                "values": [
+                  "Low",
+                  "Moderate",
+                  "Very High",
+                  "Very Low"
+                ],
+                "featureCount": 239,
+                "minZoom": 4,
+                "maxZoom": 11
+              }
             }
           ]
         },
@@ -1221,7 +1575,23 @@
               "name": "Roads",
               "file": "Roads.zip",
               "url": "data/Litani/Accesibilitty/Roads.zip",
-              "displayUrl": "data/display/Litani/Accesibilitty/Roads.topojson.gz"
+              "displayUrl": "data/display/Litani/Accesibilitty/Roads.topojson.gz",
+              "tileUrl": "data/tiles/Litani/Accesibilitty/Roads/{z}/{x}/{y}.pbf",
+              "tileLayer": "features",
+              "tileInfo": {
+                "bounds": [
+                  35.222652099824785,
+                  33.09226529970595,
+                  36.38504479966804,
+                  34.05388610013382
+                ],
+                "geometry": "LineString",
+                "field": null,
+                "values": [],
+                "featureCount": 38894,
+                "minZoom": 4,
+                "maxZoom": 11
+              }
             }
           ]
         },
@@ -1406,7 +1776,29 @@
               "name": "Land_Capability",
               "file": "Land_Capability.zip",
               "url": "data/Litani/Land_Capability/Land_Capability.zip",
-              "displayUrl": "data/display/Litani/Land_Capability/Land_Capability.topojson.gz"
+              "displayUrl": "data/display/Litani/Land_Capability/Land_Capability.topojson.gz",
+              "tileUrl": "data/tiles/Litani/Land_Capability/Land_Capability/{z}/{x}/{y}.pbf",
+              "tileLayer": "features",
+              "tileInfo": {
+                "bounds": [
+                  35.22301411713646,
+                  33.089855238190104,
+                  36.38768647013224,
+                  34.04931888488795
+                ],
+                "geometry": "MultiPolygon",
+                "field": "Ranges",
+                "values": [
+                  "High",
+                  "Low",
+                  "Moderate",
+                  "Very High",
+                  "Very Low"
+                ],
+                "featureCount": 513,
+                "minZoom": 4,
+                "maxZoom": 11
+              }
             }
           ]
         },
@@ -1420,7 +1812,33 @@
               "name": "LUC_2023",
               "file": "LUC_2023.zip",
               "url": "data/Litani/Land_Cover_Land_Use/LUC_2023.zip",
-              "displayUrl": "data/display/Litani/Land_Cover_Land_Use/LUC_2023.topojson.gz"
+              "displayUrl": "data/display/Litani/Land_Cover_Land_Use/LUC_2023.topojson.gz",
+              "tileUrl": "data/tiles/Litani/Land_Cover_Land_Use/LUC_2023/{z}/{x}/{y}.pbf",
+              "tileLayer": "features",
+              "tileInfo": {
+                "bounds": [
+                  35.22200316135178,
+                  33.089433098745914,
+                  36.38784925855614,
+                  34.04931888488797
+                ],
+                "geometry": "Polygon",
+                "field": "L1_descr",
+                "values": [
+                  "Agricultural Areas",
+                  "Artificial Areas",
+                  "Grass Land",
+                  "River",
+                  "Road Network",
+                  "Unproductive Areas",
+                  "Water Bodies",
+                  "Wetlands",
+                  "Wooded Lands"
+                ],
+                "featureCount": 11299,
+                "minZoom": 4,
+                "maxZoom": 11
+              }
             }
           ]
         },
@@ -1434,7 +1852,29 @@
               "name": "Irrigated_Crops_Land_Suitability",
               "file": "Irrigated_Crops_Land_Suitability.zip",
               "url": "data/Litani/Land_Suitability/Irrigated_Crops_Land_Suitability.zip",
-              "displayUrl": "data/display/Litani/Land_Suitability/Irrigated_Crops_Land_Suitability.topojson.gz"
+              "displayUrl": "data/display/Litani/Land_Suitability/Irrigated_Crops_Land_Suitability.topojson.gz",
+              "tileUrl": "data/tiles/Litani/Land_Suitability/Irrigated_Crops_Land_Suitability/{z}/{x}/{y}.pbf",
+              "tileLayer": "features",
+              "tileInfo": {
+                "bounds": [
+                  35.22301411713646,
+                  33.08985523819014,
+                  36.38768647013224,
+                  34.04931888488797
+                ],
+                "geometry": "MultiPolygon",
+                "field": "Ranges",
+                "values": [
+                  "High",
+                  "Low",
+                  "Moderate",
+                  "Very High",
+                  "Very Low"
+                ],
+                "featureCount": 116,
+                "minZoom": 4,
+                "maxZoom": 11
+              }
             },
             {
               "basin": "Litani",
@@ -1442,7 +1882,29 @@
               "name": "Irrigated_Trees_Land_Suitability",
               "file": "Irrigated_Trees_Land_Suitability.zip",
               "url": "data/Litani/Land_Suitability/Irrigated_Trees_Land_Suitability.zip",
-              "displayUrl": "data/display/Litani/Land_Suitability/Irrigated_Trees_Land_Suitability.topojson.gz"
+              "displayUrl": "data/display/Litani/Land_Suitability/Irrigated_Trees_Land_Suitability.topojson.gz",
+              "tileUrl": "data/tiles/Litani/Land_Suitability/Irrigated_Trees_Land_Suitability/{z}/{x}/{y}.pbf",
+              "tileLayer": "features",
+              "tileInfo": {
+                "bounds": [
+                  35.22301411713646,
+                  33.08985523819014,
+                  36.38768647013224,
+                  34.04931888488797
+                ],
+                "geometry": "MultiPolygon",
+                "field": "Ranges",
+                "values": [
+                  "High",
+                  "Low",
+                  "Moderate",
+                  "Very High",
+                  "Very Low"
+                ],
+                "featureCount": 101,
+                "minZoom": 4,
+                "maxZoom": 11
+              }
             },
             {
               "basin": "Litani",
@@ -1450,7 +1912,29 @@
               "name": "Rainfed_Annual_Crops",
               "file": "Rainfed_Annual_Crops.zip",
               "url": "data/Litani/Land_Suitability/Rainfed_Annual_Crops.zip",
-              "displayUrl": "data/display/Litani/Land_Suitability/Rainfed_Annual_Crops.topojson.gz"
+              "displayUrl": "data/display/Litani/Land_Suitability/Rainfed_Annual_Crops.topojson.gz",
+              "tileUrl": "data/tiles/Litani/Land_Suitability/Rainfed_Annual_Crops/{z}/{x}/{y}.pbf",
+              "tileLayer": "features",
+              "tileInfo": {
+                "bounds": [
+                  35.22301411713646,
+                  33.08980843182958,
+                  36.38784925815017,
+                  34.04931888488797
+                ],
+                "geometry": "MultiPolygon",
+                "field": "Ranges",
+                "values": [
+                  "High",
+                  "Low",
+                  "Moderate",
+                  "Very High",
+                  "Very Low"
+                ],
+                "featureCount": 1296,
+                "minZoom": 4,
+                "maxZoom": 11
+              }
             },
             {
               "basin": "Litani",
@@ -1458,7 +1942,29 @@
               "name": "Rainfed_Perennial_Trees_Land_Suitability",
               "file": "Rainfed_Perennial_Trees_Land_Suitability.zip",
               "url": "data/Litani/Land_Suitability/Rainfed_Perennial_Trees_Land_Suitability.zip",
-              "displayUrl": "data/display/Litani/Land_Suitability/Rainfed_Perennial_Trees_Land_Suitability.topojson.gz"
+              "displayUrl": "data/display/Litani/Land_Suitability/Rainfed_Perennial_Trees_Land_Suitability.topojson.gz",
+              "tileUrl": "data/tiles/Litani/Land_Suitability/Rainfed_Perennial_Trees_Land_Suitability/{z}/{x}/{y}.pbf",
+              "tileLayer": "features",
+              "tileInfo": {
+                "bounds": [
+                  35.22301411713646,
+                  33.08985523819012,
+                  36.38768647013224,
+                  34.04931888488797
+                ],
+                "geometry": "MultiPolygon",
+                "field": "Ranges",
+                "values": [
+                  "High",
+                  "Low",
+                  "Moderate",
+                  "Very High",
+                  "Very Low"
+                ],
+                "featureCount": 978,
+                "minZoom": 4,
+                "maxZoom": 11
+              }
             }
           ]
         },

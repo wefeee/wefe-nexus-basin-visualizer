@@ -129,6 +129,7 @@
     </main>
   </div>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://unpkg.com/leaflet.vectorgrid@1.3.0/dist/Leaflet.VectorGrid.bundled.js"></script>
   <script src="https://unpkg.com/shpjs@5.0.2/dist/shp.min.js"></script>
   <script src="https://unpkg.com/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
   <script>
@@ -231,14 +232,15 @@
         if(!filtered.length){$('categories').innerHTML='<div class="empty">No layers match this filter.</div>';return;}
         const groups=new Map();
         for(const item of filtered){if(!groups.has(item.category))groups.set(item.category,[]);groups.get(item.category).push(item);}
-        $('categories').innerHTML=[...groups].map(([category,layers])=>`<details class="category" open><summary><span>${escapeHtml(displayCategory(category))}</span><span class="category-count">${layers.length}</span></summary><div class="layer-list">${layers.map(layer=>`<label class="layer-row"><input type="checkbox" data-layer="${escapeAttr(layer.id)}" ${layer.visible?'checked':''} ${layer.loading?'disabled':''}><span class="layer-name">${escapeHtml(layer.name)}<span class="layer-meta">${layer.loading?'Loading…':layer.error?'Could not load':layer.geojson?`${layer.geojson.features?.length??0} features`:'Shapefile'}</span></span></label>`).join('')}</div></details>`).join('');
+        $('categories').innerHTML=[...groups].map(([category,layers])=>`<details class="category" open><summary><span>${escapeHtml(displayCategory(category))}</span><span class="category-count">${layers.length}</span></summary><div class="layer-list">${layers.map(layer=>`<label class="layer-row"><input type="checkbox" data-layer="${escapeAttr(layer.id)}" ${layer.visible?'checked':''} ${layer.loading?'disabled':''}><span class="layer-name">${escapeHtml(layer.name)}<span class="layer-meta">${layer.loading?'Loading…':layer.error?'Could not load':layer.geojson?`${layer.geojson.features?.length??0} features`:layer.tileInfo?`${formatNumber(layer.tileInfo.featureCount)} features · map tiles`: 'Shapefile'}</span></span></label>`).join('')}</div></details>`).join('');
         $('categories').querySelectorAll('input[data-layer]').forEach(input=>input.addEventListener('change',()=>toggleLayer(input.dataset.layer,input.checked)));
       }
 
       function applyLayerOrder(){
         for(const id of state.drawOrder){
           const group=state.layers.get(id)?.leafletLayer;
-          if(group)group.eachLayer(featureLayer=>featureLayer.bringToFront?.());
+          if(group?.bringToFront)group.bringToFront();
+          else if(group)group.eachLayer(featureLayer=>featureLayer.bringToFront?.());
         }
       }
       function renderLayerOrder(){
@@ -259,17 +261,22 @@
         const layer=state.layers.get(id);if(!layer)return;
         if(show){
           if(layer.error){toast(layer.error);renderCategories();return;}
-          if(!layer.geojson){
+          if(layer.tileUrl&&typeof L.vectorGrid?.protobuf==='function'){
+            layer.styleInfo=makeTileStyleInfo(layer.tileInfo||{});
+            layer.leafletLayer=makeVectorTileLayer(layer);
+          }else if(!layer.geojson){
             layer.loading=true;renderCategories();$('topStatus').textContent=`Loading ${layer.name}…`;
             try{layer.geojson=await readLayer(layer);}catch(error){layer.error=`${layer.name} could not be loaded: ${error.message||error}`;layer.loading=false;$('topStatus').textContent='Layer load failed';toast(layer.error);renderCategories();return;}
             layer.loading=false;
+            layer.styleInfo=makeStyleInfo(layer.geojson);
+            layer.leafletLayer=L.geoJSON(layer.geojson,{style:feature=>featureStyle(layer,feature),pointToLayer:(feature,latlng)=>pointStyle(layer,feature,latlng),onEachFeature:(feature,featureLayer)=>featureLayer.bindPopup(makePopup(layer,feature),{maxWidth:360})});
           }
-          layer.styleInfo=makeStyleInfo(layer.geojson);
-          layer.leafletLayer=L.geoJSON(layer.geojson,{style:feature=>featureStyle(layer,feature),pointToLayer:(feature,latlng)=>pointStyle(layer,feature,latlng),onEachFeature:(feature,featureLayer)=>featureLayer.bindPopup(makePopup(layer,feature),{maxWidth:360})});
           layer.visible=true;visibleLayerGroup.addLayer(layer.leafletLayer);
           if(!state.drawOrder.includes(id))state.drawOrder.push(id);
           applyLayerOrder();
-          const bounds=layer.leafletLayer.getBounds?.();if(bounds?.isValid())map.fitBounds(bounds.pad(.08),{maxZoom:13});
+          const bounds=layer.tileInfo?.bounds;
+          if(bounds?.length===4)map.fitBounds([[bounds[1],bounds[0]],[bounds[3],bounds[2]]],{padding:[16,16],maxZoom:13});
+          else {const geoBounds=layer.leafletLayer.getBounds?.();if(geoBounds?.isValid())map.fitBounds(geoBounds.pad(.08),{maxZoom:13});}
         }else{
           layer.visible=false;if(layer.leafletLayer)visibleLayerGroup.removeLayer(layer.leafletLayer);
           state.drawOrder=state.drawOrder.filter(layerId=>layerId!==id);
@@ -316,6 +323,24 @@
         const values=special?[...new Set(geojson.features.map(f=>f.properties?.[special]).filter(v=>v!==null&&v!==undefined&&String(v).trim()!==''))].sort((a,b)=>String(a).localeCompare(String(b),undefined,{numeric:true,sensitivity:'base'})):[];
         const colors=new Map(values.map((value,index)=>[String(value),COLORS[index%COLORS.length]]));
         return {geometry:first,field:special,values,colors,color};
+      }
+      function makeTileStyleInfo(info){
+        const values=info.values||[];const colors=new Map(values.map((value,index)=>[String(value),COLORS[index%COLORS.length]]));
+        const type=info.geometry||'Polygon';return {geometry:type,field:info.field||null,values,colors,color:TYPE_COLORS[type]||'#52816e'};
+      }
+      function makeVectorTileLayer(layer){
+        let url=new URL(layer.tileUrl,document.baseURI).href.replaceAll('%7B','{').replaceAll('%7D','}');
+        const vectorLayer=layer.tileLayer||'features';
+        const grid=L.vectorGrid.protobuf(url,{rendererFactory:L.canvas.tile,interactive:true,minZoom:layer.tileInfo?.minZoom??4,maxNativeZoom:layer.tileInfo?.maxZoom??11,maxZoom:18,vectorTileLayerStyles:{[vectorLayer]:(properties,zoom,dimension)=>vectorFeatureStyle(layer,properties,dimension)}});
+        grid.on('click',event=>{const feature={properties:event.layer?.properties||{}};L.popup({maxWidth:360}).setLatLng(event.latlng).setContent(makePopup(layer,feature)).openOn(map);});
+        grid.on('tileerror',()=>{if(!layer.tileErrorShown){layer.tileErrorShown=true;toast(`Some map tiles for ${layer.name} could not be loaded.`);}});
+        return grid;
+      }
+      function vectorFeatureStyle(layer,properties,dimension){
+        const info=layer.styleInfo||{};const value=info.field?properties?.[info.field]:null;const color=value==null?info.color:info.colors.get(String(value))||info.color;
+        if(dimension===1)return {radius:5,weight:1.2,color:'#fff',fill:true,fillColor:color,fillOpacity:.95};
+        if(dimension===2)return {weight:2,color,opacity:.95};
+        return {weight:1,color,opacity:.95,fill:true,fillColor:color,fillOpacity:.62};
       }
       function featureStyle(layer,feature){
         const info=layer.styleInfo||{};const value=info.field?feature.properties?.[info.field]:null;const color=value==null?info.color:info.colors.get(String(value))||info.color;
