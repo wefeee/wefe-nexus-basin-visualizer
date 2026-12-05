@@ -278,21 +278,30 @@
       }
 
       async function readLayer(layer){
+        let displayError=null;
         if(layer.displayUrl&&typeof DecompressionStream==='function'&&window.topojson?.feature){
-          const response=await fetch(new URL(layer.displayUrl,document.baseURI));
-          if(!response.ok)throw new Error(`Optimized display data returned HTTP ${response.status}.`);
-          const stream=response.body.pipeThrough(new DecompressionStream('gzip'));
-          const topology=await new Response(stream).json();
-          const objectName=Object.keys(topology.objects||{})[0];
-          if(!objectName)throw new Error('The optimized display file contains no map layer.');
-          const collection=window.topojson.feature(topology,topology.objects[objectName]);
-          if(collection?.type==='FeatureCollection')return collection;
-          throw new Error('The optimized display file is not a feature collection.');
+          try{
+            const response=await fetch(new URL(layer.displayUrl,document.baseURI));
+            if(!response.ok)throw new Error(`Optimized display data returned HTTP ${response.status}.`);
+            const stream=response.body.pipeThrough(new DecompressionStream('gzip'));
+            const topology=await new Response(stream).json();
+            const objectName=Object.keys(topology.objects||{})[0];
+            if(!objectName)throw new Error('The optimized display file contains no map layer.');
+            const collection=window.topojson.feature(topology,topology.objects[objectName]);
+            if(collection?.type==='FeatureCollection')return collection;
+            throw new Error('The optimized display file is not a feature collection.');
+          }catch(error){
+            displayError=error;
+            console.warn(`Optimized display data failed for ${layer.name}; trying the original shapefile.`,error);
+            $('topStatus').textContent=`Trying original data for ${layer.name}…`;
+          }
         }
         if(typeof window.shp!=='function')throw new Error('The shapefile reader did not load. Check your internet connection and reload the page.');
-        const response=await fetch(new URL(layer.url,document.baseURI));
-        if(!response.ok)throw new Error(`Layer download returned HTTP ${response.status}.`);
-        const result=await window.shp(await response.arrayBuffer());
+        let response;
+        try{response=await fetch(new URL(layer.url,document.baseURI));}catch(error){if(displayError)throw new Error(`The compact display copy could not be loaded (${displayError.message}); the original shapefile fetch also failed (${error.message}).`);throw error;}
+        if(!response.ok){if(displayError)throw new Error(`The compact display copy failed (${displayError.message}); the original shapefile returned HTTP ${response.status}.`);throw new Error(`Layer download returned HTTP ${response.status}.`);}
+        let result;
+        try{result=await window.shp(await response.arrayBuffer());}catch(error){if(displayError)throw new Error(`The compact display copy failed (${displayError.message}); the original shapefile could not be read (${error.message}).`);throw error;}
         const collection=Array.isArray(result)?result[0]:result;
         if(!collection||collection.type!=='FeatureCollection')throw new Error('No features were returned from this shapefile.');
         return collection;
