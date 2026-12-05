@@ -130,6 +130,7 @@
   </div>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="https://unpkg.com/shpjs@5.0.2/dist/shp.min.js"></script>
+  <script src="https://unpkg.com/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
   <script>
     (() => {
       const COLORS = ['#3d8069','#d49a37','#5d83a8','#b96850','#896da3','#6a9b42','#c17d9c','#478a99','#bb7043','#777b43','#5f6fb2','#a9874f','#4d8b60','#a25d72','#668caa','#9b773e','#53877f','#8b6d9d','#b28e3d','#71845c'];
@@ -277,6 +278,17 @@
       }
 
       async function readLayer(layer){
+        if(layer.displayUrl&&typeof DecompressionStream==='function'&&window.topojson?.feature){
+          const response=await fetch(new URL(layer.displayUrl,document.baseURI));
+          if(!response.ok)throw new Error(`Optimized display data returned HTTP ${response.status}.`);
+          const stream=response.body.pipeThrough(new DecompressionStream('gzip'));
+          const topology=await new Response(stream).json();
+          const objectName=Object.keys(topology.objects||{})[0];
+          if(!objectName)throw new Error('The optimized display file contains no map layer.');
+          const collection=window.topojson.feature(topology,topology.objects[objectName]);
+          if(collection?.type==='FeatureCollection')return collection;
+          throw new Error('The optimized display file is not a feature collection.');
+        }
         if(typeof window.shp!=='function')throw new Error('The shapefile reader did not load. Check your internet connection and reload the page.');
         const response=await fetch(new URL(layer.url,document.baseURI));
         if(!response.ok)throw new Error(`Layer download returned HTTP ${response.status}.`);

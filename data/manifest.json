@@ -156,7 +156,8 @@
               "category": "Land_Capability",
               "name": "Land_Capability",
               "file": "Land_Capability.zip",
-              "url": "data/Abou_Ali/Land_Capability/Land_Capability.zip"
+              "url": "data/Abou_Ali/Land_Capability/Land_Capability.zip",
+              "displayUrl": "data/display/Abou_Ali/Land_Capability/Land_Capability.topojson.gz"
             }
           ]
         },
@@ -182,28 +183,32 @@
               "category": "Land_Suitability",
               "name": "Irrigated_Crops_Land_Suitability",
               "file": "Irrigated_Crops_Land_Suitability.zip",
-              "url": "data/Abou_Ali/Land_Suitability/Irrigated_Crops_Land_Suitability.zip"
+              "url": "data/Abou_Ali/Land_Suitability/Irrigated_Crops_Land_Suitability.zip",
+              "displayUrl": "data/display/Abou_Ali/Land_Suitability/Irrigated_Crops_Land_Suitability.topojson.gz"
             },
             {
               "basin": "Abou_Ali",
               "category": "Land_Suitability",
               "name": "Irrigated_Trees_Land_Suitability",
               "file": "Irrigated_Trees_Land_Suitability.zip",
-              "url": "data/Abou_Ali/Land_Suitability/Irrigated_Trees_Land_Suitability.zip"
+              "url": "data/Abou_Ali/Land_Suitability/Irrigated_Trees_Land_Suitability.zip",
+              "displayUrl": "data/display/Abou_Ali/Land_Suitability/Irrigated_Trees_Land_Suitability.topojson.gz"
             },
             {
               "basin": "Abou_Ali",
               "category": "Land_Suitability",
               "name": "Rainfed_Annual_Crops",
               "file": "Rainfed_Annual_Crops.zip",
-              "url": "data/Abou_Ali/Land_Suitability/Rainfed_Annual_Crops.zip"
+              "url": "data/Abou_Ali/Land_Suitability/Rainfed_Annual_Crops.zip",
+              "displayUrl": "data/display/Abou_Ali/Land_Suitability/Rainfed_Annual_Crops.topojson.gz"
             },
             {
               "basin": "Abou_Ali",
               "category": "Land_Suitability",
               "name": "Rainfed_Perennial_Trees_Land_Suitability",
               "file": "Rainfed_Perennial_Trees_Land_Suitability.zip",
-              "url": "data/Abou_Ali/Land_Suitability/Rainfed_Perennial_Trees_Land_Suitability.zip"
+              "url": "data/Abou_Ali/Land_Suitability/Rainfed_Perennial_Trees_Land_Suitability.zip",
+              "displayUrl": "data/display/Abou_Ali/Land_Suitability/Rainfed_Perennial_Trees_Land_Suitability.topojson.gz"
             }
           ]
         },
@@ -764,7 +769,8 @@
               "category": "Land_Cover_Land_Use",
               "name": "LUC_2023",
               "file": "LUC_2023.zip",
-              "url": "data/Damour/Land_Cover_Land_Use/LUC_2023.zip"
+              "url": "data/Damour/Land_Cover_Land_Use/LUC_2023.zip",
+              "displayUrl": "data/display/Damour/Land_Cover_Land_Use/LUC_2023.topojson.gz"
             }
           ]
         },
@@ -777,35 +783,40 @@
               "category": "Land_Suitability",
               "name": "Irrigated_Crops_Land_Suitability",
               "file": "Irrigated_Crops_Land_Suitability.zip",
-              "url": "data/Damour/Land_Suitability/Irrigated_Crops_Land_Suitability.zip"
+              "url": "data/Damour/Land_Suitability/Irrigated_Crops_Land_Suitability.zip",
+              "displayUrl": "data/display/Damour/Land_Suitability/Irrigated_Crops_Land_Suitability.topojson.gz"
             },
             {
               "basin": "Damour",
               "category": "Land_Suitability",
               "name": "Irrigated_Trees_Land_Suitability",
               "file": "Irrigated_Trees_Land_Suitability.zip",
-              "url": "data/Damour/Land_Suitability/Irrigated_Trees_Land_Suitability.zip"
+              "url": "data/Damour/Land_Suitability/Irrigated_Trees_Land_Suitability.zip",
+              "displayUrl": "data/display/Damour/Land_Suitability/Irrigated_Trees_Land_Suitability.topojson.gz"
             },
             {
               "basin": "Damour",
               "category": "Land_Suitability",
               "name": "Land_Capability",
               "file": "Land_Capability.zip",
-              "url": "data/Damour/Land_Suitability/Land_Capability.zip"
+              "url": "data/Damour/Land_Suitability/Land_Capability.zip",
+              "displayUrl": "data/display/Damour/Land_Suitability/Land_Capability.topojson.gz"
             },
             {
               "basin": "Damour",
               "category": "Land_Suitability",
               "name": "Rainfed_Annual_Crops",
               "file": "Rainfed_Annual_Crops.zip",
-              "url": "data/Damour/Land_Suitability/Rainfed_Annual_Crops.zip"
+              "url": "data/Damour/Land_Suitability/Rainfed_Annual_Crops.zip",
+              "displayUrl": "data/display/Damour/Land_Suitability/Rainfed_Annual_Crops.topojson.gz"
             },
             {
               "basin": "Damour",
               "category": "Land_Suitability",
               "name": "Rainfed_Perennial_Trees_Land_Suitability",
               "file": "Rainfed_Perennial_Trees_Land_Suitability.zip",
-              "url": "data/Damour/Land_Suitability/Rainfed_Perennial_Trees_Land_Suitability.zip"
+              "url": "data/Damour/Land_Suitability/Rainfed_Perennial_Trees_Land_Suitability.zip",
+              "displayUrl": "data/display/Damour/Land_Suitability/Rainfed_Perennial_Trees_Land_Suitability.topojson.gz"
             }
           ]
         },
@@ -1077,7 +1088,8 @@
               "category": "Land_Capability",
               "name": "Land_Capability",
               "file": "Land_Capability.zip",
-              "url": "data/Ibrahim/Land_Capability/Land_Capability.zip"
+              "url": "data/Ibrahim/Land_Capability/Land_Capability.zip",
+              "displayUrl": "data/display/Ibrahim/Land_Capability/Land_Capability.topojson.gz"
             }
           ]
         },
@@ -1103,28 +1115,32 @@
               "category": "Land_Suitability",
               "name": "Irrigated_Crops_Land_Suitability",
               "file": "Irrigated_Crops_Land_Suitability.zip",
-              "url": "data/Ibrahim/Land_Suitability/Irrigated_Crops_Land_Suitability.zip"
+              "url": "data/Ibrahim/Land_Suitability/Irrigated_Crops_Land_Suitability.zip",
+              "displayUrl": "data/display/Ibrahim/Land_Suitability/Irrigated_Crops_Land_Suitability.topojson.gz"
             },
             {
               "basin": "Ibrahim",
               "category": "Land_Suitability",
               "name": "Irrigated_Trees_Land_Suitability",
               "file": "Irrigated_Trees_Land_Suitability.zip",
-              "url": "data/Ibrahim/Land_Suitability/Irrigated_Trees_Land_Suitability.zip"
+              "url": "data/Ibrahim/Land_Suitability/Irrigated_Trees_Land_Suitability.zip",
+              "displayUrl": "data/display/Ibrahim/Land_Suitability/Irrigated_Trees_Land_Suitability.topojson.gz"
             },
             {
               "basin": "Ibrahim",
               "category": "Land_Suitability",
               "name": "Rainfed_Annual_Crops",
               "file": "Rainfed_Annual_Crops.zip",
-              "url": "data/Ibrahim/Land_Suitability/Rainfed_Annual_Crops.zip"
+              "url": "data/Ibrahim/Land_Suitability/Rainfed_Annual_Crops.zip",
+              "displayUrl": "data/display/Ibrahim/Land_Suitability/Rainfed_Annual_Crops.topojson.gz"
             },
             {
               "basin": "Ibrahim",
               "category": "Land_Suitability",
               "name": "Rainfed_Perennial_Trees_Land_Suitability",
               "file": "Rainfed_Perennial_Trees_Land_Suitability.zip",
-              "url": "data/Ibrahim/Land_Suitability/Rainfed_Perennial_Trees_Land_Suitability.zip"
+              "url": "data/Ibrahim/Land_Suitability/Rainfed_Perennial_Trees_Land_Suitability.zip",
+              "displayUrl": "data/display/Ibrahim/Land_Suitability/Rainfed_Perennial_Trees_Land_Suitability.topojson.gz"
             }
           ]
         },
@@ -1204,7 +1220,8 @@
               "category": "Accesibilitty",
               "name": "Roads",
               "file": "Roads.zip",
-              "url": "data/Litani/Accesibilitty/Roads.zip"
+              "url": "data/Litani/Accesibilitty/Roads.zip",
+              "displayUrl": "data/display/Litani/Accesibilitty/Roads.topojson.gz"
             }
           ]
         },
@@ -1388,7 +1405,8 @@
               "category": "Land_Capability",
               "name": "Land_Capability",
               "file": "Land_Capability.zip",
-              "url": "data/Litani/Land_Capability/Land_Capability.zip"
+              "url": "data/Litani/Land_Capability/Land_Capability.zip",
+              "displayUrl": "data/display/Litani/Land_Capability/Land_Capability.topojson.gz"
             }
           ]
         },
@@ -1401,7 +1419,8 @@
               "category": "Land_Cover_Land_Use",
               "name": "LUC_2023",
               "file": "LUC_2023.zip",
-              "url": "data/Litani/Land_Cover_Land_Use/LUC_2023.zip"
+              "url": "data/Litani/Land_Cover_Land_Use/LUC_2023.zip",
+              "displayUrl": "data/display/Litani/Land_Cover_Land_Use/LUC_2023.topojson.gz"
             }
           ]
         },
@@ -1414,28 +1433,32 @@
               "category": "Land_Suitability",
               "name": "Irrigated_Crops_Land_Suitability",
               "file": "Irrigated_Crops_Land_Suitability.zip",
-              "url": "data/Litani/Land_Suitability/Irrigated_Crops_Land_Suitability.zip"
+              "url": "data/Litani/Land_Suitability/Irrigated_Crops_Land_Suitability.zip",
+              "displayUrl": "data/display/Litani/Land_Suitability/Irrigated_Crops_Land_Suitability.topojson.gz"
             },
             {
               "basin": "Litani",
               "category": "Land_Suitability",
               "name": "Irrigated_Trees_Land_Suitability",
               "file": "Irrigated_Trees_Land_Suitability.zip",
-              "url": "data/Litani/Land_Suitability/Irrigated_Trees_Land_Suitability.zip"
+              "url": "data/Litani/Land_Suitability/Irrigated_Trees_Land_Suitability.zip",
+              "displayUrl": "data/display/Litani/Land_Suitability/Irrigated_Trees_Land_Suitability.topojson.gz"
             },
             {
               "basin": "Litani",
               "category": "Land_Suitability",
               "name": "Rainfed_Annual_Crops",
               "file": "Rainfed_Annual_Crops.zip",
-              "url": "data/Litani/Land_Suitability/Rainfed_Annual_Crops.zip"
+              "url": "data/Litani/Land_Suitability/Rainfed_Annual_Crops.zip",
+              "displayUrl": "data/display/Litani/Land_Suitability/Rainfed_Annual_Crops.topojson.gz"
             },
             {
               "basin": "Litani",
               "category": "Land_Suitability",
               "name": "Rainfed_Perennial_Trees_Land_Suitability",
               "file": "Rainfed_Perennial_Trees_Land_Suitability.zip",
-              "url": "data/Litani/Land_Suitability/Rainfed_Perennial_Trees_Land_Suitability.zip"
+              "url": "data/Litani/Land_Suitability/Rainfed_Perennial_Trees_Land_Suitability.zip",
+              "displayUrl": "data/display/Litani/Land_Suitability/Rainfed_Perennial_Trees_Land_Suitability.topojson.gz"
             }
           ]
         },
