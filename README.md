@@ -2,6 +2,16 @@
 
 A static web map for the Abou Ali, Beirut, Damour, Ibrahim, and Litani basins. The five basin datasets and their intervention PDFs are included in `data/`, so the basin choices appear automatically; visitors do not have to browse to a folder. The interface uses a blue and white palette, with a layer export panel and controls for layer drawing order.
 
+## How we prepared the GitHub repository
+
+1. **Placed the static viewer at the repository root.** `index.html` contains the layout, styles, and JavaScript. Leaflet draws the interactive map, and Esri supplies the basemap.
+2. **Organized GIS layers by basin and category.** The `data/` folder contains Abou Ali, Beirut, Damour, Ibrahim, and Litani, with layers grouped into categories such as hydrology and accessibility.
+3. **Packaged shapefiles individually.** We split the source archive into 166 ZIP packages. Each ZIP keeps a layer’s shapefile components and attributes together so the viewer can load the layer on demand and offer the original package for download.
+4. **Bundled maps and logos.** We added 10 intervention PDFs to the basin folders and stored the partner logos in `assets/partners/`.
+5. **Created the layer catalog.** The viewer reads `data/manifest.json` at startup to build its basin and layer menus and find the shapefile ZIPs and PDFs by relative path.
+6. **Prepared compact display copies for selected layers.** The viewer tries the compressed TopoJSON in `data/display/` when available and falls back to the original shapefile ZIP if needed.
+7. **Kept the files together for GitHub Pages.** Keeping `index.html`, `data/`, and `assets/` together lets the browser resolve layer, PDF, and logo paths from the site root.
+
 ## Run it from Jupyter
 
 1. Open `Start_Basin_Viewer.ipynb` in local JupyterLab on Windows.
